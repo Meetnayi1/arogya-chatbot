@@ -1,0 +1,22 @@
+Fever – Elevated body temperature often caused by infection or inflammation; symptoms may include chills, sweating, headache, and fatigue – Rest, drink plenty of fluids, take paracetamol 500 mg every 6–8 hours if needed – Fever above 39°C for more than 3 days, or with severe shortness of breath or chest pain
+
+Common Cold – Viral infection of the nose and throat; symptoms include runny nose, sneezing, mild cough, sore throat – Rest, drink warm fluids, use steam inhalation, consider paracetamol for discomfort – Persistent high fever, severe breathing difficulty, or symptoms lasting over 10 days
+
+Headache (Tension) – Dull, aching head pain often caused by stress, dehydration, or eye strain – Rest in a quiet, dark place, stay hydrated, consider paracetamol or ibuprofen if suitable – Sudden severe headache, headache after injury, or with vision changes or weakness
+
+Cough – Irritation of the airways due to infection, allergies, or pollutants – Drink warm fluids, use steam inhalation, avoid smoke, consider honey (if not diabetic) – Cough lasting more than 3 weeks, coughing blood, or severe shortness of breath
+
+Sore Throat – Inflammation of the throat from viral or bacterial infection – Gargle with warm salt water, drink warm fluids, consider lozenges or mild pain relief – Severe difficulty swallowing, high fever, or difficulty breathing
+
+Diarrhea – Loose, watery stools caused by infection, food intolerance, or medication – Drink oral rehydration solution (ORS), avoid dairy and fatty foods, rest – Signs of dehydration, blood in stool, high fever, or symptoms lasting more than 3 days
+
+Vomiting – Forceful emptying of stomach contents due to infection, food poisoning, or motion sickness – Sip clear fluids, avoid solid food until better, rehydrate with ORS – Persistent vomiting, dehydration, blood in vomit, or severe abdominal pain
+
+Allergic Rhinitis – Immune reaction to pollen, dust, or pet dander causing sneezing, runny nose, and itchy eyes – Avoid allergens, use saline nasal spray, consider antihistamines – Breathing difficulty, swelling of face or throat, or symptoms unresponsive to medicine
+
+Migraine – Severe throbbing headache often with nausea, vomiting, and light sensitivity – Rest in a quiet dark room, stay hydrated, use migraine-specific medicine if prescribed – Sudden severe headache, neurological symptoms, or vision loss
+
+Food Poisoning – Illness from contaminated food causing nausea, vomiting, diarrhea, and stomach cramps – Drink plenty of fluids, use ORS, eat bland foods like rice or toast – High fever, blood in stool, severe dehydration, or persistent vomiting
+```
+
+
